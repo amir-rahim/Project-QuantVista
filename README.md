@@ -4,11 +4,25 @@ Project QuantVista — a learning project built while working through quantitati
 
 ## How to set up the project
 
+### Locally
+
+Create and activate the virtual environment:
+
 ```bash
+python -m venv venv
 venv\Scripts\activate
 ```
+
+Install the requirements:
 
 ```bash
 pip install -r requirements.txt
 ```
 
+### Docker Image
+
+
+
+## AI Disclaimer
+
+AI tooling was used during the planning phase of this project to help elicit requirements, define the project architecture, and structure a phased learning roadmap for QuantLib and quantitative finance concepts. No AI-generated code was used — all implementation, pricing logic, and tests were written independently as part of the learning process.

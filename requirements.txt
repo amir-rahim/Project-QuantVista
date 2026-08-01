@@ -1,0 +1,11 @@
+streamlit
+pytest
+fastapi
+QuantLib-Python
+pydantic
+uvicorn
+python-dotenv
+requests
+httpx
+numpy
+pandas
